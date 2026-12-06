@@ -52,6 +52,7 @@ html[data-lang="pt"] .en{display:none!important}
 .nb{font-size:12px;font-weight:600;letter-spacing:.04em;padding:9px 14px;border-radius:99px;background:#fff;border:1px solid var(--line)}
 .nb:hover{background:var(--ink);color:#fff}
 @media(max-width:1240px){.tz{display:none}}
+@media(max-width:1180px){.links a{padding:8px 11px;font-size:13px}}
 @media(max-width:980px){.links,.tz{display:none}}
 
 /* hero */
@@ -354,6 +355,55 @@ textarea:focus{border-color:var(--claro)}
 .desk img{display:block;width:100%;height:auto}
 .desk figcaption{display:grid;grid-template-columns:34px 1fr;margin-top:16px;font-size:14.5px;color:#c3c8ce;max-width:70ch}
 .desk figcaption small{font-size:11.5px;color:var(--claro);padding-top:3px}
+/* ===== pricing (no values) ===== */
+.pr-lead{color:#4c5259;max-width:56ch;margin:16px auto 0;font-size:16.5px}
+#pricing .k{font-size:12px;color:var(--blue);font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+.pr-h h3{font-weight:600;font-size:clamp(30px,3.4vw,50px);letter-spacing:-.05em;line-height:1;margin:12px 0 12px}
+.pr-h p{color:#4c5259;max-width:52ch}
+.pr-h.center p{margin:0 auto}
+.pv{display:inline-block;margin:22px 0 18px;font-weight:600;font-size:clamp(22px,2.2vw,30px);letter-spacing:-.04em}
+.pv.big{display:block;font-size:clamp(34px,4vw,56px);line-height:1}
+.pr-lp,.pr-mod{margin-top:46px;background:var(--paper);border:1px solid var(--line);border-radius:32px;padding:clamp(24px,3.4vw,48px)}
+.pr-lp{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,60px)}
+.dots{list-style:none;margin-top:14px}
+.dots li{padding:12px 0 12px 22px;border-top:1px solid var(--line);font-size:15px;position:relative}
+.dots li:before{content:"";position:absolute;left:2px;top:19px;width:7px;height:7px;border-radius:50%;background:var(--blue)}
+.pr-lp h5{font-size:12px;color:var(--grey);font-weight:500;margin:22px 0 4px}
+.extra{list-style:none}
+.extra li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px dashed var(--line);font-size:14px;color:#4c5259}
+.extra em{font-style:normal;color:var(--grey);font-size:12.5px;white-space:nowrap}
+.pr-mod{margin-top:18px}
+.mods{list-style:none;margin-top:26px;border-top:2px solid var(--ink)}
+.mods li{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;padding:16px 10px;border-bottom:1px solid var(--line)}
+.mods li.mk{background:rgba(63,101,147,.07)}
+.mods .n{font-size:13px;color:var(--blue);font-weight:500}
+.mods b{font-weight:600;font-size:17px;letter-spacing:-.02em}
+.mods p{font-size:14px;color:#6b7179;margin-top:2px}
+.mods .r{font-size:12.5px;color:var(--grey);white-space:nowrap}
+.tg{font-style:normal;display:inline-block;margin-left:8px;padding:3px 10px;border-radius:99px;background:var(--blue);color:#fff;font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;vertical-align:3px}
+.pr-pk{margin-top:70px}
+.pkgs{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}
+.pkg{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:26px;display:flex;flex-direction:column}
+.pkg.dark{background:var(--ink);color:#fff;border-color:transparent}
+.pkg .kk{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--claro);margin-bottom:8px}
+.pkg h4{font-weight:600;font-size:26px;letter-spacing:-.04em}
+.pkg .ds{font-size:14px;color:#6b7179;margin-top:6px;min-height:42px}
+.pkg.dark .ds{color:var(--claro)}
+.pkg .pv{font-size:20px;margin:20px 0 6px}
+.pkg ul{list-style:none;margin:8px 0 22px}
+.pkg li{padding:9px 0;border-top:1px solid var(--line);font-size:14px}
+.pkg.dark li{border-color:rgba(255,255,255,.12);color:#dfe3e7}
+.pkg .pill{margin-top:auto;align-self:flex-start}
+.pill.sm{padding:10px 10px 10px 18px;font-size:13.5px}
+.pr-two{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.pr-two>div{border:1px solid var(--line);border-radius:28px;padding:clamp(22px,3vw,40px);background:rgba(255,255,255,.45);backdrop-filter:blur(12px)}
+.fine{font-size:13px;color:var(--grey);margin-top:16px}
+.pr-cta{margin-top:18px;background:var(--ink);color:#fff;border-radius:32px;padding:clamp(28px,4vw,56px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.pr-cta h3{font-weight:600;font-size:clamp(28px,3vw,44px);letter-spacing:-.05em;line-height:1.02;max-width:18ch}
+.pr-cta p{color:#c3c8ce;max-width:42ch;font-size:15.5px}
+@media(max-width:1100px){.pkgs{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.pr-lp,.pr-two{grid-template-columns:1fr}}
+@media(max-width:600px){.pkgs{grid-template-columns:1fr}.mods li{grid-template-columns:32px 1fr;padding:14px 4px}.mods .r{grid-column:2}.pkg .ds{min-height:0}}
 /* ===== services showcase ===== */
 .svc{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:46px}
 .sv{background:var(--paper);border:1px solid var(--line);border-radius:32px;padding:clamp(24px,3.4vw,46px);display:flex;flex-direction:column;position:relative;overflow:hidden}
@@ -405,6 +455,7 @@ textarea:focus{border-color:var(--claro)}
     <a href="#concept"><span class="en">Concept</span><span class="pt">Conceito</span></a>
     <a href="#work"><span class="en">Work</span><span class="pt">Trabalhos</span></a>
     <a href="#services"><span class="en">Services</span><span class="pt">Serviços</span></a>
+    <a href="#pricing"><span class="en">Investment</span><span class="pt">Investimento</span></a>
     <a href="#contact"><span class="en">Contact</span><span class="pt">Contato</span></a>
   </div>
   <div class="rt">
@@ -622,7 +673,7 @@ textarea:focus{border-color:var(--claro)}
   </div>
   <div class="lps reveal">
     <div class="top">
-      <h4><span class="en">Landing pages I've made</span><span class="pt">Landing pages que eu fiz</span></h4>
+      <h4><span class="en">Landing pages made by ONE</span><span class="pt">Landing pages feitas pela ONE</span></h4>
       <p><span class="en">Real screens, on the phone. Drag sideways.</span><span class="pt">Telas reais, no celular. Arraste para o lado.</span></p>
     </div>
     <figure class="lpd"><div class="bar"><i></i><i></i><i></i><span>Mariana Mota · <span class="en">on the computer</span><span class="pt">no computador</span></span></div><img src="assets/prints/lp-mm-desk.jpg" alt="Mariana Mota · landing page" loading="lazy" decoding="async"></figure>
@@ -632,6 +683,46 @@ textarea:focus{border-color:var(--claro)}
     <div class="reveal"><span class="nn">01</span><h5><span class="en">Send a message</span><span class="pt">Mande uma mensagem</span></h5><p><span class="en">Tell me what you need and how your business works today.</span><span class="pt">Conte o que você precisa e como o seu negócio funciona hoje.</span></p></div>
     <div class="reveal"><span class="nn">02</span><h5><span class="en">A conversation</span><span class="pt">Uma conversa</span></h5><p><span class="en">We talk it through, then you get a written proposal with scope and timeline.</span><span class="pt">A gente conversa e você recebe uma proposta escrita, com escopo e prazo.</span></p></div>
     <div class="reveal"><span class="nn">03</span><h5><span class="en">We build it together</span><span class="pt">Construímos juntos</span></h5><p><span class="en">You follow every step and test it before it goes live.</span><span class="pt">Você acompanha cada etapa e testa antes de ir ao ar.</span></p></div>
+  </div>
+</section>
+
+<section class="sec" id="pricing" style="padding-top:0">
+  <div class="center reveal">
+    <span class="eyebrow dot"><span class="en">Investment</span><span class="pt">Investimento</span></span>
+    <h2 class="h2" style="margin-top:18px"><span class="en">You pay for what <span class="g">your company uses.</span></span><span class="pt">Você paga pelo que <span class="g">a sua empresa usa.</span></span></h2>
+    <p class="pr-lead"><span class="en">Start with a landing page or with the essentials. Each new feature adds to what is already there, without redoing anything.</span><span class="pt">Comece com uma landing page ou com o essencial. Cada funcionalidade nova se soma ao que já existe, sem refazer nada.</span></p>
+  </div>
+
+  <div class="pr-lp reveal">
+    <div class="pr-h"><span class="k">01 · <span class="en">Landing page only</span><span class="pt">Só a landing page</span></span><h3><span class="en">Custom landing page</span><span class="pt">Landing page sob medida</span></h3>
+      <p><span class="en">A page that presents your business and takes the client straight to WhatsApp or to booking.</span><span class="pt">Uma página que apresenta o seu negócio e leva o cliente direto para o WhatsApp ou para o agendamento.</span></p>
+      <div class="pv big"><span class="en">Price on request</span><span class="pt">Valor sob consulta</span></div>
+      <a class="pill black" data-order="landing" href="#"><span class="en">Ask us</span><span class="pt">Fale com a gente</span> <span class="arr">→</span></a></div>
+    <div><ul class="dots"><li><span class="en">Exclusive design, no template</span><span class="pt">Design exclusivo, sem template</span></li><li><span class="en">Works well on phone and computer</span><span class="pt">Funciona bem no celular e no computador</span></li><li><span class="en">Words organised to sell (you review them)</span><span class="pt">Textos organizados para vender (você revisa)</span></li><li><span class="en">WhatsApp button, form and map</span><span class="pt">Botão de WhatsApp, formulário e mapa</span></li><li><span class="en">Ready for Google (basic SEO) and fast to open</span><span class="pt">Pronta para o Google (SEO básico) e rápida para abrir</span></li><li><span class="en">Preview before publishing and 2 rounds of changes</span><span class="pt">Prévia antes de publicar e 2 rodadas de ajuste</span></li><li><span class="en">Average delivery: 7 to 10 business days</span><span class="pt">Prazo médio: 7 a 10 dias úteis</span></li></ul><h5><span class="en">Extras</span><span class="pt">Extras</span></h5><ul class="extra"><li><span><span class="en">Hosting, text and photo updates, security</span><span class="pt">Hospedagem, ajustes de texto e foto, segurança</span></span><em><span class="en">monthly</span><span class="pt">mensal</span></em></li><li><span><span class="en">Extra section (gallery, team, FAQ, quiz…)</span><span class="pt">Seção extra (galeria, equipe, perguntas, quiz…)</span></span><em><span class="en">each</span><span class="pt">cada</span></em></li><li><span><span class="en">Full institutional site with several pages</span><span class="pt">Site institucional completo, com várias páginas</span></span><em><span class="en">project</span><span class="pt">projeto</span></em></li><li><span><span class="en">Domain (.com.br), paid directly in the company’s name</span><span class="pt">Domínio (.com.br), pago direto em nome da empresa</span></span><em><span class="en">yearly</span><span class="pt">anual</span></em></li></ul></div>
+  </div>
+
+  <div class="pr-mod reveal">
+    <div class="pr-h"><span class="k">02 · <span class="en">Management system</span><span class="pt">Sistema de gestão</span></span><h3><span class="en">Each feature <span class="g">adds to the total.</span></span><span class="pt">Cada funcionalidade <span class="g">soma ao total.</span></span></h3>
+      <p><span class="en">Example with the modules of a complete system for a clinic. The marked lines are where each package stops.</span><span class="pt">Exemplo com os módulos de um sistema completo para clínica. As linhas marcadas são onde cada pacote para.</span></p></div>
+    <ol class="mods"><li class=""><span class="n">01</span><div><b><span class="en">System base</span><span class="pt">Base do sistema</span></b><p><span class="en">Login, access profiles, team and an app you install on the phone</span><span class="pt">Login, perfis de acesso, equipe e app instalável no celular</span></p></div><span class="r"></span></li><li class=""><span class="n">02</span><div><b><span class="en">Clients</span><span class="pt">Clientes</span></b><p><span class="en">Records, LGPD consent, alerts and a log of who viewed or changed what</span><span class="pt">Cadastro, aceite LGPD, alertas e registro de quem viu ou alterou</span></p></div><span class="r"></span></li><li class="mk"><span class="n">03</span><div><b><span class="en">Schedule</span><span class="pt">Agenda</span> <em class="tg"><span class="en">Essential</span><span class="pt">Essencial</span></em></b><p><span class="en">By professional and room, no clashes, blocks, paid deposit and notifications</span><span class="pt">Por profissional e sala, sem conflito, bloqueios, sinal pago e notificações</span></p></div><span class="r"><span class="en">Package stops here</span><span class="pt">Fecha um pacote</span></span></li><li class=""><span class="n">04</span><div><b><span class="en">Forms and records</span><span class="pt">Fichas e prontuário</span></b><p><span class="en">Editable templates, face and body maps, progress with measurements</span><span class="pt">Modelos editáveis, mapas facial e corporal, evolução com medidas</span></p></div><span class="r"></span></li><li class="mk"><span class="n">05</span><div><b><span class="en">Quotes and documents</span><span class="pt">Orçamentos e documentos</span> <em class="tg"><span class="en">Care</span><span class="pt">Atendimento</span></em></b><p><span class="en">Quote sent to the client and the business’s documents</span><span class="pt">Orçamento enviado ao cliente e documentos da clínica</span></p></div><span class="r"><span class="en">Package stops here</span><span class="pt">Fecha um pacote</span></span></li><li class=""><span class="n">06</span><div><b><span class="en">Services and pricing</span><span class="pt">Serviços e precificação</span></b><p><span class="en">Price, costs and real profit of each service</span><span class="pt">Preço, custos e lucro real de cada procedimento</span></p></div><span class="r"></span></li><li class=""><span class="n">07</span><div><b><span class="en">Sales, packages and finance</span><span class="pt">Vendas, pacotes e financeiro</span></b><p><span class="en">A sale creates instalments, payables and receivables, month summary</span><span class="pt">Venda gera parcelas, contas a pagar e receber, resumo do mês</span></p></div><span class="r"></span></li><li class=""><span class="n">08</span><div><b><span class="en">Team payouts</span><span class="pt">Repasses da equipe</span></b><p><span class="en">Commission calculated on its own when a session is finished</span><span class="pt">Comissão calculada sozinha ao finalizar o atendimento</span></p></div><span class="r"></span></li><li class="mk"><span class="n">09</span><div><b><span class="en">Stock</span><span class="pt">Estoque</span> <em class="tg"><span class="en">Management</span><span class="pt">Gestão</span></em></b><p><span class="en">Batches, expiry dates, automatic deduction and alerts</span><span class="pt">Lotes, validade, baixa automática e alertas</span></p></div><span class="r"><span class="en">Package stops here</span><span class="pt">Fecha um pacote</span></span></li><li class=""><span class="n">10</span><div><b><span class="en">Leads, broadcasts and referrals</span><span class="pt">Leads, disparos e indicações</span></b><p><span class="en">Contact funnel, bulk messages and a referral programme</span><span class="pt">Funil de contatos, mensagens em massa e programa de indicação</span></p></div><span class="r"></span></li><li class=""><span class="n">11</span><div><b><span class="en">Reports and diagnosis</span><span class="pt">Relatórios e diagnóstico</span></b><p><span class="en">Month numbers, attendance, approved quotes</span><span class="pt">Números do mês, comparecimento, orçamentos aprovados</span></p></div><span class="r"></span></li><li class=""><span class="n">12</span><div><b><span class="en">Ask the system (AI)</span><span class="pt">Pergunte ao sistema (IA)</span></b><p><span class="en">The team asks in plain Portuguese and the AI answers with the company’s data</span><span class="pt">A equipe pergunta em português e a IA responde com os dados da empresa</span></p></div><span class="r"></span></li><li class="mk"><span class="n">13</span><div><b><span class="en">AI on WhatsApp</span><span class="pt">IA no WhatsApp</span> <em class="tg"><span class="en">Complete</span><span class="pt">Completo</span></em></b><p><span class="en">Answers 24 h, checks free slots and leaves a pre-booking for reception</span><span class="pt">Atende 24 h, consulta horários livres e deixa pré-reserva para a recepção</span></p></div><span class="r"><span class="en">Package stops here</span><span class="pt">Fecha um pacote</span></span></li><li class=""><span class="n">14</span><div><b><span class="en">Migration from the old system</span><span class="pt">Migração do sistema antigo</span></b><p><span class="en">Clients, schedule and history imported (optional)</span><span class="pt">Clientes, agenda e histórico importados (opcional)</span></p></div><span class="r"><span class="en">Optional</span><span class="pt">Opcional</span></span></li></ol>
+  </div>
+
+  <div class="pr-pk">
+    <div class="pr-h center reveal"><span class="k">03 · <span class="en">Packages</span><span class="pt">Pacotes</span></span><h3><span class="en">The most common <span class="g">stopping points.</span></span><span class="pt">Os pontos de parada <span class="g">mais comuns.</span></span></h3>
+      <p><span class="en">You can start with any package and move up later: you only pay the difference.</span><span class="pt">Dá para começar em qualquer pacote e subir depois: você paga só a diferença.</span></p></div>
+    <div class="pkgs"><article class="pkg  reveal"><h4><span class="en">Essential</span><span class="pt">Essencial</span></h4><p class="ds"><span class="en">To organise the schedule and the clients.</span><span class="pt">Para organizar a agenda e os clientes.</span></p><div class="pv"><span class="en">Price on request</span><span class="pt">Valor sob consulta</span></div><ul><li><span class="en">Access and team</span><span class="pt">Acessos e equipe</span></li><li><span class="en">Clients and LGPD</span><span class="pt">Clientes e LGPD</span></li><li><span class="en">Full schedule</span><span class="pt">Agenda completa</span></li><li><span class="en">App on the phone</span><span class="pt">App no celular</span></li></ul><a class="pill black sm" data-order="system" href="#"><span class="en">Ask us</span><span class="pt">Fale com a gente</span> <span class="arr">→</span></a></article><article class="pkg  reveal"><h4><span class="en">Care</span><span class="pt">Atendimento</span></h4><p class="ds"><span class="en">For those who see clients and need a history.</span><span class="pt">Para quem atende e precisa de histórico.</span></p><div class="pv"><span class="en">Price on request</span><span class="pt">Valor sob consulta</span></div><ul><li><span class="en">Everything in Essential</span><span class="pt">Tudo do Essencial</span></li><li><span class="en">Forms and records</span><span class="pt">Fichas e prontuário</span></li><li><span class="en">Quotes and documents</span><span class="pt">Orçamentos e documentos</span></li><li><span class="en">Client progress</span><span class="pt">Evolução do cliente</span></li></ul><a class="pill black sm" data-order="system" href="#"><span class="en">Ask us</span><span class="pt">Fale com a gente</span> <span class="arr">→</span></a></article><article class="pkg  reveal"><h4><span class="en">Management</span><span class="pt">Gestão</span></h4><p class="ds"><span class="en">To really see the money and the stock.</span><span class="pt">Para ver o dinheiro e o estoque de verdade.</span></p><div class="pv"><span class="en">Price on request</span><span class="pt">Valor sob consulta</span></div><ul><li><span class="en">Everything in Care</span><span class="pt">Tudo do Atendimento</span></li><li><span class="en">Price and profit per service</span><span class="pt">Preços e lucro por serviço</span></li><li><span class="en">Sales, packages and finance</span><span class="pt">Vendas, pacotes e financeiro</span></li><li><span class="en">Payouts and stock</span><span class="pt">Repasses e estoque</span></li></ul><a class="pill black sm" data-order="system" href="#"><span class="en">Ask us</span><span class="pt">Fale com a gente</span> <span class="arr">→</span></a></article><article class="pkg dark reveal"><span class="kk"><span class="en">Most complete</span><span class="pt">Mais completo</span></span><h4><span class="en">Complete with AI</span><span class="pt">Completo com IA</span></h4><p class="ds"><span class="en">To grow with 24-hour service.</span><span class="pt">Para crescer com atendimento 24 horas.</span></p><div class="pv"><span class="en">Price on request</span><span class="pt">Valor sob consulta</span></div><ul><li><span class="en">Everything in Management</span><span class="pt">Tudo do Gestão</span></li><li><span class="en">Leads, broadcasts and referrals</span><span class="pt">Leads, disparos e indicações</span></li><li><span class="en">Reports and diagnosis</span><span class="pt">Relatórios e diagnóstico</span></li><li><span class="en">AI on WhatsApp and “ask the system”</span><span class="pt">IA no WhatsApp e “pergunte ao sistema”</span></li></ul><a class="pill white sm" data-order="system" href="#"><span class="en">Ask us</span><span class="pt">Fale com a gente</span> <span class="arr">→</span></a></article></div>
+  </div>
+
+  <div class="pr-two">
+    <div class="reveal"><span class="k">04 · <span class="en">The monthly fee includes</span><span class="pt">A mensalidade inclui</span></span><ul class="dots"><li><span class="en">Own server in Brazil and the system’s domain set up</span><span class="pt">Servidor próprio no Brasil e o domínio do sistema configurado</span></li><li><span class="en">Daily encrypted backup</span><span class="pt">Backup diário criptografado</span></li><li><span class="en">Fixes, security updates and small improvements</span><span class="pt">Correções, atualizações de segurança e melhorias pequenas</span></li><li><span class="en">WhatsApp support during business hours</span><span class="pt">Suporte pelo WhatsApp em horário comercial</span></li><li><span class="en">The system belongs to your company: export the data whenever you want</span><span class="pt">O sistema é da sua empresa: os dados podem ser exportados quando quiser</span></li></ul>
+      <p class="fine"><span class="en">AI usage and WhatsApp (Meta) message fees are charged by consumption, passed on with no margin. They depend on the volume of conversations and appear separately on the invoice.</span><span class="pt">O uso da inteligência artificial e as tarifas de mensagens do WhatsApp (Meta) são cobrados pelo consumo, repassados sem margem. Dependem do volume de conversas e aparecem separados na fatura.</span></p></div>
+    <div class="reveal"><span class="k">05 · <span class="en">How payment works</span><span class="pt">Como funciona o pagamento</span></span><ul class="dots"><li><span class="en">Landing page: half to start, half on delivery</span><span class="pt">Landing page: metade para começar, metade na entrega</span></li><li><span class="en">System: one part on signing, the rest split across deliveries</span><span class="pt">Sistema: uma parte na assinatura e o restante dividido pelas entregas</span></li><li><span class="en">Card instalments available (with the card fee)</span><span class="pt">Parcelamento no cartão disponível (com a taxa da operadora)</span></li><li><span class="en">The monthly fee starts when the system goes into use</span><span class="pt">A mensalidade começa quando o sistema entra em uso</span></li><li><span class="en">Features outside the table: quoted separately</span><span class="pt">Funcionalidades fora da tabela: orçamento à parte</span></li></ul></div>
+  </div>
+
+  <div class="pr-cta reveal">
+    <h3><span class="en">Want to know the price for your company?</span><span class="pt">Quer saber o valor para a sua empresa?</span></h3>
+    <p><span class="en">Tell us how your business works today and we send a proposal with scope, timeline and price.</span><span class="pt">Conte como o seu negócio funciona hoje e a gente manda uma proposta com escopo, prazo e valor.</span></p>
+    <a class="pill white" data-order="quote" href="#"><span class="en">Get in touch</span><span class="pt">Entrar em contato</span> <span class="arr">→</span></a>
   </div>
 </section>
 
@@ -697,7 +788,7 @@ $('#langBtn').onclick=()=>setLang(L()==='en'?'pt':'en');
 const clock=()=>{ const d=new Date(), f=o=>new Intl.DateTimeFormat(L()==='pt'?'pt-BR':'en-GB',{timeZone:'America/Fortaleza',...o}).format(d);
   $('#clock').textContent=f({hour:'2-digit',minute:'2-digit'})+' · '+f({day:'2-digit',month:'short',year:'numeric'}); };
 setInterval(clock,15000); onLang.push(clock);
-const secs=['top','about','concept','work','services','contact'];
+const secs=['top','about','concept','work','services','pricing','contact'];
 addEventListener('scroll',()=>{ $('#nav').classList.toggle('solid',scrollY>30);
   let cur='top'; for(const id of secs){ if(document.getElementById(id).getBoundingClientRect().top<innerHeight*.4) cur=id; }
   $$('#links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur)); },{passive:true});
@@ -966,7 +1057,7 @@ $$('.tour').forEach(el=>{
 const LPS=[['lp-mm-hero','Mariana Mota','Architecture · opening','Arquitetura · abertura'],['lp-mm-quiz','Mariana Mota','Palette quiz','Quiz de paleta'],['lp-mm-slider','Mariana Mota','Plan to room, drag to compare','Do estudo ao real, arraste para comparar'],
   ['lp-vv-open','Instituto Vivanti','Site · opening','Site · abertura'],['lp-vv-manifesto','Instituto Vivanti','Manifesto','Manifesto'],['lp-vv-about','Instituto Vivanti','The clinic','A clínica']];
 $('#strip').innerHTML=LPS.map(l=>`<figure><div class="ph"><img src="assets/prints/${l[0]}.jpg" alt="${esc(l[1])} · ${esc(l[2])}" loading="lazy" decoding="async"></div><figcaption><b>${l[1]}</b><span><span class="en">${l[2]}</span><span class="pt">${l[3]}</span></span></figcaption></figure>`).join('');
-const order=kind=>{ const sub=kind==='system'?t('A system with ONE','Um sistema com a ONE'):t('A landing page with ONE','Uma landing page com a ONE');
+const order=kind=>{ const sub=kind==='system'?t('A system with ONE','Um sistema com a ONE'):kind==='landing'?t('A landing page with ONE','Uma landing page com a ONE'):t('A quote from ONE','Orçamento com a ONE');
   location.href='mailto:ttflavio@icloud.com?subject='+encodeURIComponent(sub); };
 $$('[data-order]').forEach(a=>a.addEventListener('click',e=>{ e.preventDefault(); order(a.dataset.order); }));
 
@@ -975,7 +1066,7 @@ async function copyMail(){ try{ await navigator.clipboard.writeText('ttflavio@ic
 
 const go=id=>()=>document.getElementById(id).scrollIntoView({behavior:reduce?'auto':'smooth'});
 const cmds=()=>[[t('Home','Início'),go('top')],[t('Studio','Estúdio'),go('about')],['ONE · UM · UNIQUE · ÚNICO',go('concept')],[t('Work','Trabalhos'),go('work')],
-  ['Instituto Vivanti',go('vivanti')],['Rede Cuida+',go('cuida')],['MyFlat',go('myflat')],[t('Services','Serviços'),go('services')],[t('Order a system','Pedir um sistema'),()=>order('system')],[t('Order a landing page','Pedir uma landing page'),()=>order('landing')],[t('Built with you','Criado com você'),go('together')],[t('Contact','Contato'),go('contact')],
+  ['Instituto Vivanti',go('vivanti')],['Rede Cuida+',go('cuida')],['MyFlat',go('myflat')],[t('Services','Serviços'),go('services')],[t('Investment','Investimento'),go('pricing')],[t('Order a system','Pedir um sistema'),()=>order('system')],[t('Order a landing page','Pedir uma landing page'),()=>order('landing')],[t('Built with you','Criado com você'),go('together')],[t('Contact','Contato'),go('contact')],
   [t('Copy email','Copiar e-mail'),copyMail],[t('Português','English'),()=>setLang(L()==='en'?'pt':'en')]];
 let sel=0, shown=[]; const norm=s=>s.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu,'');
 function drawPal(){ const q=norm($('#palIn').value); shown=cmds().filter(c=>norm(c[0]).includes(q)); sel=Math.min(sel,Math.max(0,shown.length-1));
