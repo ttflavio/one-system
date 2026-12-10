@@ -608,8 +608,9 @@ textarea:focus{border-color:var(--claro)}
           <li><b>01</b><span class="en">Double booking is impossible in the database, not just on screen.</span><span class="pt">Reserva duplicada é impossível no banco, não só na tela.</span></li>
           <li><b>02</b><span class="en">Reads every channel every 30 minutes. A clash becomes a warning.</span><span class="pt">Lê todos os canais a cada 30 minutos. Conflito vira aviso.</span></li>
           <li><b>03</b><span class="en">A message from the cleaning team becomes one task per flat.</span><span class="pt">A mensagem da equipe de limpeza vira uma pendência por flat.</span></li>
+          <li><b>04</b><span class="en">A direct booking site: guests book with you, with no platform fee.</span><span class="pt">Site de reserva direta: o hóspede reserva com você, sem comissão de plataforma.</span></li>
         </ul>
-        <div class="tags"><span><span class="en">Calendar</span><span class="pt">Calendário</span></span><span><span class="en">Channels</span><span class="pt">Canais</span></span><span><span class="en">Finance</span><span class="pt">Financeiro</span></span></div>
+        <div class="tags"><span><span class="en">Calendar</span><span class="pt">Calendário</span></span><span><span class="en">Channels</span><span class="pt">Canais</span></span><span><span class="en">Finance</span><span class="pt">Financeiro</span></span><span><span class="en">Direct booking</span><span class="pt">Reserva direta</span></span></div>
       </div>
       <div class="demo" style="display:flex;flex-direction:column;gap:14px">
         <div class="panel">
@@ -764,6 +765,7 @@ textarea:focus{border-color:var(--claro)}
   <h2 class="h2" style="margin-top:22px"><span class="en">Got an idea? <span class="g">Let's make it your system.</span></span><span class="pt">Tem uma ideia? <span class="g">Vamos fazer dela o seu sistema.</span></span></h2>
   <div class="cta">
     <a class="pill white" href="mailto:ttflavio@icloud.com" id="mail"><span class="en">Send an email</span><span class="pt">Mandar um e-mail</span> <span class="arr">→</span></a>
+    <a class="pill white" href="https://wa.me/5583988791229" target="_blank" rel="noopener" id="wa"><span class="en">Talk on WhatsApp</span><span class="pt">Falar no WhatsApp</span> <span class="arr">→</span></a>
     <a class="pill dim" href="#services"><span class="en">See services</span><span class="pt">Ver serviços</span></a>
   </div>
   <div class="giant" aria-hidden="true">ONE SYSTEM</div>
@@ -1032,7 +1034,9 @@ const TOURS={
   ['mf-calendar','Calendar','Calendário','Every flat, every channel in its own colour. The database refuses any overlapping dates.','Todos os flats, cada canal na sua cor. O banco recusa qualquer sobreposição de datas.'],
   ['mf-channels','Channels','Canais','Each flat linked to Airbnb, Booking and Decolar. Read every 30 minutes, with a warning when two bookings clash.','Cada flat ligado ao Airbnb, Booking e Decolar. Leitura a cada 30 minutos, com aviso quando duas reservas disputam a data.'],
   ['mf-bookings','Bookings','Reservas','Filter by flat, channel and status. Search by guest, phone or code.','Filtre por flat, canal e status. Busque por hóspede, telefone ou código.'],
-  ['mf-desk','Front desk','Portaria','Visitors and deliveries for each flat, ready for the front desk.','Visitantes e encomendas de cada flat, prontos para a portaria.']]
+  ['mf-desk','Front desk','Portaria','Visitors and deliveries for each flat, ready for the front desk.','Visitantes e encomendas de cada flat, prontos para a portaria.'],
+  ['mf-site','Direct booking site','Site de reserva direta','Each flat with photos, amenities and house rules, on a page of the company itself. Demo data.','Cada flat com fotos, comodidades e horários, numa página da própria empresa. Dados de demonstração.'],
+  ['mf-dates','Dates and total','Datas e total','The guest sees only free dates and the total before sending. The request waits for the team to confirm. Demo data.','O hóspede vê só as datas livres e o total antes de enviar. O pedido espera a equipe confirmar. Dados de demonstração.']]
 };
 $$('.tour').forEach(el=>{
   const steps=TOURS[el.dataset.tour]; let i=0;
